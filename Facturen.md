@@ -5,8 +5,6 @@ To create a **Factuur** use the code below
 Note: the fields below are only the required ones, for more fields see the e-boekhouden api documentation
 
 ```java
-// open a session if not already
-api.openSession();
 
 List<FactuurRegel> regels = new ArrayList<>();
         
