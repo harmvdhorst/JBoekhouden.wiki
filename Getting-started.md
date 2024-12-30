@@ -1,0 +1,13 @@
+For getting started with this library we need an instance of the JBoekhouden class
+
+```java
+// this api object can be used to call all the requests this library has to offer
+JBoekhouden api = JBoekhouden.builder()
+        .setUsername("username")
+        .setSecurityCodes("code1", "code2")
+        .build();
+
+// now we can open a session (required for the other requests to work)
+api.openSession();
+
+```
