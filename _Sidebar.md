@@ -5,3 +5,4 @@
 ***
 * [Requests](https://github.com/harmvdhorst/JBoekhouden/wiki/Requests)
   * [Facturen](https://github.com/harmvdhorst/JBoekhouden/wiki/Facturen)
+  * [Grootboekrekening](https://github.com/harmvdhorst/JBoekhouden/wiki/Grootboekrekening)
