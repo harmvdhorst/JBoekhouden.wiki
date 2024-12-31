@@ -3,6 +3,7 @@
 ### Design
 * For this library I have chosen for the POJO approach. This is because (in my opinion) it is the easiest to use.
 * All requests in this library use a Builder to create an instance of themselves, again for ease of use.
+* Some of the string fields are replaced with an enum to make it less error sensitive.
 
 ### What features are implemented
 * All add/create requests
