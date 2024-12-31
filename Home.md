@@ -1,4 +1,5 @@
 # Welcome to the JBoekhouden wiki!
+For installation instructions click [here](https://github.com/harmvdhorst/JBoekhouden/wiki/Installation)
 
 ### Design
 * For this library I have chosen for the POJO approach. This is because (in my opinion) it is the easiest to use.
