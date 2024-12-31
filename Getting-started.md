@@ -13,3 +13,5 @@ JBoekhouden api = JBoekhouden.builder()
 api.openSession();
 
 ```
+
+For all requests click [here](https://github.com/harmvdhorst/JBoekhouden/wiki/Requests)
