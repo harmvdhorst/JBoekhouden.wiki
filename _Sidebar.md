@@ -9,3 +9,4 @@
   * [Grootboekrekening](https://github.com/harmvdhorst/JBoekhouden/wiki/Grootboekrekening)
   * [Mutatie](https://github.com/harmvdhorst/JBoekhouden/wiki/Mutatie)
   * [Relatie](https://github.com/harmvdhorst/JBoekhouden/wiki/Relatie)
+  * [Saldi-&-Saldo](https://github.com/harmvdhorst/JBoekhouden/wiki/Saldi-&-Saldo)
