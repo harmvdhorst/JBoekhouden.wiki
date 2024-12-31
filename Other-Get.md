@@ -47,8 +47,6 @@ List<Kostenplaats> kostenplaatsen = response.Kostenplaatsen;
 To fetch a list of **OpenPost** use the code below
 
 ```java
-import nl.harmvdhorst.jboekhouden.objects.OpenPost;
-
 // the OpSoort enum is used here
 GetOpenPostenResponse response = api.getOpenPosten(OpSoort.Crediteuren);
 
