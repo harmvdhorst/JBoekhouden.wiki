@@ -5,6 +5,19 @@ To create a **Mutatie** use the code below
 Note: the fields below are only the required ones, for more fields see the e-boekhouden api documentation
 
 ```java
+List<MutatieRegel> regels = new ArrayList<>();
+
+// add some entries
+regels.add(MutatieRegel.builder()
+        .setBedragInvoer(0.0f)
+        .setBedragExclBTW(0.0f)
+        .setBedragBTW(0.0f)
+        .setBedragInclBTW(0.0f)
+        .setBTWCode(BTWCode.GEEN)
+        .setBTWPercentage(0.0f)
+        .setTegenrekeningCode("Example")
+        .build());
+
 AddMutatieRequest request = AddMutatieRequest.builder()
         .setSoort(Soort.FactuurVerstuurd)
         .setDatum(new Date())
@@ -13,6 +26,7 @@ AddMutatieRequest request = AddMutatieRequest.builder()
         .setFactuurnummer("Example")
         .setOmschrijving("Example")
         .setBetalingstermijn("Example")
+        .setMutatieRegels(regels)
         .build();
 
 AddMutatieResponse response = api.addMutatie(request);
