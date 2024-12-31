@@ -11,3 +11,5 @@
   * [Relatie](https://github.com/harmvdhorst/JBoekhouden/wiki/Relatie)
   * [Saldi-&-Saldo](https://github.com/harmvdhorst/JBoekhouden/wiki/Saldi-&-Saldo)
   * [Other Get](https://github.com/harmvdhorst/JBoekhouden/wiki/Other-Get)
+  * [CloseSession-&-AutoLogin](https://github.com/harmvdhorst/JBoekhouden/wiki/CloseSession-&-AutoLogin)
+
