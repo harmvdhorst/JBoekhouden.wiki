@@ -5,6 +5,8 @@ For getting started with this library we need an instance of the JBoekhouden cla
 JBoekhouden api = JBoekhouden.builder()
         .setUsername("username")
         .setSecurityCodes("code1", "code2")
+        .setSource("Example") // optional
+        .setAdministratieGUID("Example") // only fill in, if a sub session is needed
         .build();
 
 // now we can open a session (required for the other requests to work)
