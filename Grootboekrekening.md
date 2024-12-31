@@ -5,8 +5,6 @@ To create a **Grootboekrekening** use the code below
 Note: the fields below are only the required ones, for more fields see the e-boekhouden api documentation
 
 ```java
-import nl.harmvdhorst.jboekhouden.response.AddGrootboekrekeningResponse;
-
 AddGrootboekrekeningRequest request = AddGrootboekrekeningRequest.builder()
         .setCode("Example")
         .setOmschrijving("Example")
@@ -23,7 +21,6 @@ Long Gb_ID = response.Gb_ID;
 To fetch a list of **Grootboekrekening** use the code below
 
 ```java
-
 Filter filter = Filter.builder()
         .setID("Example")
         .setCode("Example")
