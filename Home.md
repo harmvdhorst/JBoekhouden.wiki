@@ -1,5 +1,6 @@
 # Welcome to the JBoekhouden wiki!
 For installation instructions click [here](https://github.com/harmvdhorst/JBoekhouden/wiki/Installation)
+For further documentation see e-boekhouden api documentation [NL](https://cdn.e-boekhouden.nl/handleiding/Documentatie_soap.pdf) or [EN](https://cdn.e-boekhouden.nl/handleiding/Documentation_soap_english.pdf)
 
 ### Design
 * For this library I have chosen for the POJO approach. This is because (in my opinion) it is the easiest to use.
