@@ -8,7 +8,7 @@ Note: the fields below are only the required ones, for more fields see the e-boe
 AddGrootboekrekeningRequest request = AddGrootboekrekeningRequest.builder()
         .setCode("Example")
         .setOmschrijving("Example")
-        .setCategorie(Categorie.BAL)
+        .setCategorie("Example")
         .build();
 
 AddGrootboekrekeningResponse response = api.addGrootboekrekening(request);
@@ -24,7 +24,7 @@ To fetch a list of **Grootboekrekening** use the code below
 Filter filter = Filter.builder()
         .setID("Example")
         .setCode("Example")
-        .setCategorie(Categorie.BAL)
+        .setCategorie("Example")
         .build();
 
 GetGrootboekrekeningenResponse response = api.getGrootboekrekeningen(filter);
@@ -43,7 +43,7 @@ To update a **Grootboekrekening** use the code below
 AddGrootboekrekeningRequest request = AddGrootboekrekeningRequest.builder()
         .setCode("Example")
         .setOmschrijving("Example")
-        .setCategorie(Categorie.BAL)
+        .setCategorie("Example")
         .build();
 
 UpdateGrootboekrekeningResponse response = api.updateGrootboekrekening(request);
