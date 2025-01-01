@@ -7,7 +7,7 @@ Filter filter = Filter.builder()
         .setKostenPlaatsId(0L)
         .setDatumVan(new Date())
         .setDatumTot(new Date())
-        .setCategorie(Categorie.VW)
+        .setCategorie("Example")
         .build();
 
 GetSaldiResponse response = api.getSaldi(filter);
